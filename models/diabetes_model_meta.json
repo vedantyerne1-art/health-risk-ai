@@ -1,0 +1,25 @@
+{
+  "model_type": "LogisticRegression",
+  "features": [
+    "preg",
+    "plas",
+    "pres",
+    "skin",
+    "insu",
+    "mass",
+    "pedi",
+    "age"
+  ],
+  "zero_as_missing_columns": [],
+  "target_mapping": {
+    "tested_positive/positive/yes/true/1": 1,
+    "tested_negative/negative/no/false/0": 0
+  },
+  "metrics": {
+    "accuracy": 0.7142857142857143,
+    "precision": 0.6086956521739131,
+    "recall": 0.5185185185185185,
+    "f1": 0.56,
+    "roc_auc": 0.8229629629629629
+  }
+}

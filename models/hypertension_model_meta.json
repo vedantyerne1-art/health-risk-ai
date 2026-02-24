@@ -1,0 +1,22 @@
+{
+  "model_type": "LogisticRegression",
+  "features": [
+    "age_in_years",
+    "gender",
+    "bmi",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "metrics": {
+    "accuracy": 0.9742142857142857,
+    "precision": 0.9909948542024014,
+    "recall": 0.935438170410848,
+    "f1": 0.9624154086413327,
+    "roc_auc": 0.9901482822395334
+  }
+}
